@@ -1,0 +1,13 @@
+# Configuration MySQL (Copier vers database.properties et modifier)
+db.server=localhost
+db.port=3306
+db.database=hanoutmanager
+db.user=hanout
+db.password=hanout123
+
+# Serveur HTTP
+server.port=8081
+
+# Application
+currency=DH
+stock.seuil_alerte=10

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Android 9+ bloque le HTTP non chiffré par défaut.
+    Le backend HanoutManager tourne en HTTP sur le réseau local (port 8081),
+    on l'autorise donc ici. ⚠ Uniquement pour le développement :
+    en production, il faudrait passer le serveur en HTTPS.
+-->
+<network-security-config>
+    <base-config cleartextTrafficPermitted="true" />
+</network-security-config>

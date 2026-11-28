@@ -1,0 +1,24 @@
+*.iml
+.gradle
+local.properties
+.DS_Store
+.externalNativeBuild
+.cxx
+
+# Build outputs
+/build
+/app/build
+/backend/build
+/backend/out
+/captures
+
+# IDE specific files
+/.idea/
+!.idea/misc.xml
+!.idea/gradle.xml
+!.idea/compiler.xml
+!.idea/runConfigurations.xml
+!.idea/vcs.xml
+
+# Private configuration containing local credentials
+/backend/config/database.properties

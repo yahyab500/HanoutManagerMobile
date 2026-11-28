@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Couleurs de la marque HanoutManager -->
+    <color name="brand_primary">#FF2E7D32</color>
+    <color name="brand_primary_container">#FFC8E6C9</color>
+    <color name="brand_on_primary_container">#FF1B5E20</color>
+    <color name="brand_secondary">#FFF57C00</color>
+
+    <!-- Badges (stock, statut de vente...) -->
+    <color name="badge_green">#FF2E7D32</color>
+    <color name="badge_red">#FFC62828</color>
+    <color name="badge_orange">#FFEF6C00</color>
+    <color name="badge_grey">#FF757575</color>
+
+    <!-- Graphique -->
+    <color name="chart_bar">#FF43A047</color>
+    <color name="chart_text">#FF8A8A8A</color>
+</resources>

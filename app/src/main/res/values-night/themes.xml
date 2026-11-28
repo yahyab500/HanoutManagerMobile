@@ -1,0 +1,12 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Thème sombre -->
+    <style name="Base.Theme.HanoutManagerMobile" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">#FF81C784</item>
+        <item name="colorOnPrimary">#FF003909</item>
+        <item name="colorPrimaryContainer">#FF1B5E20</item>
+        <item name="colorOnPrimaryContainer">#FFC8E6C9</item>
+        <item name="colorSecondary">#FFFFB74D</item>
+        <item name="colorSecondaryContainer">#FF2E4F30</item>
+        <item name="colorOnSecondaryContainer">#FFC8E6C9</item>
+    </style>
+</resources>
